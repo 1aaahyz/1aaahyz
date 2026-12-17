@@ -1,13 +1,14 @@
 <h3 align="center">嗨，我是 1aaahyz</h3>
 
 <p align="center">
-  把 AI 做成顺手的本机工具：多模型文档评审 · 多 Agent 协作 · 静态资料站<br>
-  <sub>Local-first AI tools — multi-LLM document review, multi-agent roundtable, and a hand-built static encyclopedia.</sub>
+  把 AI 做成顺手的本机工具：多模型文档评审 · 多 Agent 协作 · 本地资料检索 · 静态资料站<br>
+  <sub>Local-first AI tools — multi-LLM document review, multi-agent roundtable, local document search, and a hand-built static encyclopedia.</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/1aaahyz/pingshentuan"><img alt="pingshentuan" src="https://img.shields.io/badge/pingshentuan-多模型评审-3b82f6?style=flat-square"></a>
   <a href="https://github.com/1aaahyz/agent-roundtable"><img alt="agent-roundtable" src="https://img.shields.io/badge/agent--roundtable-多Agent协作-2d59c4?style=flat-square"></a>
+  <a href="https://github.com/1aaahyz/docdex"><img alt="docdex" src="https://img.shields.io/badge/docdex-本地资料柜-7c3aed?style=flat-square"></a>
   <a href="https://1aaahyz.github.io/petdex/"><img alt="petdex" src="https://img.shields.io/badge/petdex-宠物图鉴-002fa7?style=flat-square"></a>
 </p>
 
@@ -41,6 +42,19 @@ Next.js + TypeScript 的本机多 Agent 协作工作台：有界讨论、人类�
 [源码](https://github.com/1aaahyz/agent-roundtable) · [CI 运行情况](https://github.com/1aaahyz/agent-roundtable/actions)
 
 `Next.js` `TypeScript` `Multi-Agent` `Local-first` `53 smoke checks`
+
+### 本地资料柜 · docdex
+
+[![tests](https://github.com/1aaahyz/docdex/actions/workflows/tests.yml/badge.svg)](https://github.com/1aaahyz/docdex/actions/workflows/tests.yml)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/1aaahyz/docdex/blob/main/LICENSE)
+
+把任意本地文件夹注册成资料库，一键接入豆包 / Qoder CN / WorkBuddy / CodeBuddy / Cursor / Claude Code / Codex，让 AI 检索本地文档并带出处引用；数据只留在本机。
+
+零依赖 Node.js 本地索引 + MCP 服务：中英文混合 BM25 检索、增量索引、6 个 MCP 工具（stdio + Streamable HTTP）、隐私文件默认跳过。
+
+[源码](https://github.com/1aaahyz/docdex) · [MCP 工具参考](https://github.com/1aaahyz/docdex/blob/main/docs/mcp-tools.md)
+
+`Node.js` `MCP` `本地检索` `BM25` `零依赖` `66 tests`
 
 ### 万界宠物图鉴 · petdex
 
