@@ -28,7 +28,7 @@
 
 [源码](https://github.com/1aaahyz/pingshentuan) · [下载桌面端](https://github.com/1aaahyz/pingshentuan/releases/tag/v0.14.0) · [HTTP API 文档](https://github.com/1aaahyz/pingshentuan/blob/main/docs/http-api.md)
 
-`Node.js` `MCP` `Electron` `OpenAI 兼容` `155 tests`
+`Node.js` `MCP` `Electron` `OpenAI 兼容` `160 tests`
 
 ### 智能体圆桌 · agent-roundtable
 
@@ -41,7 +41,7 @@ Next.js + TypeScript 的本机多 Agent 协作工作台：有界讨论、人类�
 
 [源码](https://github.com/1aaahyz/agent-roundtable) · [CI 运行情况](https://github.com/1aaahyz/agent-roundtable/actions)
 
-`Next.js` `TypeScript` `Multi-Agent` `Local-first` `53 smoke checks`
+`Next.js` `TypeScript` `Multi-Agent` `Local-first` `54 smoke checks`
 
 ### 本地资料柜 · docdex
 
@@ -54,7 +54,7 @@ Next.js + TypeScript 的本机多 Agent 协作工作台：有界讨论、人类�
 
 [源码](https://github.com/1aaahyz/docdex) · [MCP 工具参考](https://github.com/1aaahyz/docdex/blob/main/docs/mcp-tools.md)
 
-`Node.js` `MCP` `本地检索` `BM25` `零依赖` `66 tests`
+`Node.js` `MCP` `本地检索` `BM25` `零依赖` `77 tests`
 
 ### 万界宠物图鉴 · petdex
 
